@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+A=0000, B=0000, Cin=0, S=0, Cout=00000
+A=0101, B=0011, Cin=0, S=0, Cout=10000
+A=0111, B=0110, Cin=1, S=0, Cout=11100
+A=1001, B=0111, Cin=1, S=1, Cout=00011
+A=1111, B=1111, Cin=1, S=1, Cout=11111

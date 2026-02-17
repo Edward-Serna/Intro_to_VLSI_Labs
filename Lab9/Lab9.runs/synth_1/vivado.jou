@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Dec  4 11:49:40 2025
+# Process ID         : 11672
+# Current directory  : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab9/Lab9.runs/synth_1
+# Command line       : vivado.exe -log fp_mult_32.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source fp_mult_32.tcl
+# Log file           : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab9/Lab9.runs/synth_1/fp_mult_32.vds
+# Journal file       : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab9/Lab9.runs/synth_1\vivado.jou
+# Running On         : DESKTOP-G5FEACV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16801 MB
+# Swap memory        : 9426 MB
+# Total Virtual      : 26228 MB
+# Available Virtual  : 1661 MB
+#-----------------------------------------------------------
+source fp_mult_32.tcl -notrace

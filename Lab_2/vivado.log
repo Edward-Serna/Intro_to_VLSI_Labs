@@ -1,0 +1,110 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Thu Sep 18 11:48:46 2025
+# Process ID         : 34936
+# Current directory  : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent2312 C:\Users\serna\OneDrive\Documents\Vivado\Intro_to_VLSI\Lab_2\Lab_2.xpr
+# Log file           : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/vivado.log
+# Journal file       : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2\vivado.jou
+# Running On         : DESKTOP-G5FEACV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16801 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 24586 MB
+# Available Virtual  : 4010 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/serna/OneDrive - University of Texas at San Antonio/School/EE 4513 Intro into VLSI Design/Lab_2' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:07 . Memory (MB): peak = 1211.926 ; gain = 114.059
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'cla_8bit_tb'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'cla_8bit_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj cla_8bit_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.srcs/sources_1/new/Lab_2.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module partial_full_adder
+INFO: [VRFC 10-311] analyzing module cla_logic
+INFO: [VRFC 10-311] analyzing module cla_4bit
+INFO: [VRFC 10-311] analyzing module cla_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.srcs/sim_1/new/Lab_2_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module cla_8bit_tb
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot cla_8bit_tb_behav xil_defaultlib.cla_8bit_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot cla_8bit_tb_behav xil_defaultlib.cla_8bit_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.partial_full_adder
+Compiling module xil_defaultlib.cla_logic
+Compiling module xil_defaultlib.cla_4bit
+Compiling module xil_defaultlib.cla_8bit
+Compiling module xil_defaultlib.cla_8bit_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot cla_8bit_tb_behav
+INFO: [USF-XSim-69] 'elaborate' step finished in '3' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_2/Lab_2.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "cla_8bit_tb_behav -key {Behavioral:sim_1:Functional:cla_8bit_tb} -tclbatch {cla_8bit_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source cla_8bit_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+A=00001000, B=00000001, Cin=1, Sum=00001010, Cout=0
+A=00000001, B=00000001, Cin=0, Sum=00000010, Cout=0
+A=10011000, B=10000001, Cin=1, Sum=00011010, Cout=1
+A=10101010, B=01000001, Cin=0, Sum=11101011, Cout=0
+A=10001000, B=00100001, Cin=0, Sum=10101001, Cout=0
+A=00101000, B=00010000, Cin=1, Sum=00111001, Cout=0
+A=00001000, B=00000010, Cin=1, Sum=00001011, Cout=0
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'cla_8bit_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:05 ; elapsed = 00:00:07 . Memory (MB): peak = 1251.289 ; gain = 16.871
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Sep 18 11:52:15 2025...

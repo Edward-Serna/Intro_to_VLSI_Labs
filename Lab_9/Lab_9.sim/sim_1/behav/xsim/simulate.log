@@ -1,0 +1,52 @@
+Time resolution is 1 ps
+IEEE 754 Single Precision Multiplier Test
+
+ Test 1: Simple Positive Numbers: 
+Time=0: result=40c00000
+Time=10000: A=40000000 (2.000000) * B=40400000 (3.000000) = Result=40c00000 (6.000000), Expected=6.000000
+
+ Test 2: Positive and Negative:
+Time=10000: result=c0c00000
+Time=20000: A=40000000 (2.000000) * B=c0400000 (-3.000000) = Result=c0c00000 (-6.000000), Expected=-6.000000
+
+ Test 3: Two Negative Numbers: 
+Time=20000: result=40c00000
+Time=30000: A=c0000000 (-2.000000) * B=c0400000 (-3.000000) = Result=40c00000 (6.000000), Expected=6.000000
+
+ Test 4: Multiplication with 1.0: 
+Time=30000: result=40a00000
+Time=40000: A=3f800000 (1.000000) * B=40a00000 (5.000000) = Result=40a00000 (5.000000), Expected=5.000000
+
+ Test 5: Multiplication with 0.5: 
+Time=40000: result=40000000
+Time=50000: A=3f000000 (0.500000) * B=40800000 (4.000000) = Result=40000000 (2.000000), Expected=2.000000
+
+ Test 6: Small Numbers: 
+Time=50000: result=3d800000
+Time=60000: A=3e800000 (0.250000) * B=3e800000 (0.250000) = Result=3d800000 (0.062500), Expected=0.062500
+
+ Test 7: Large Numbers: 
+Time=60000: result=47c35000
+Time=70000: A=42c80000 (100.000000) * B=447a0000 (1000.000000) = Result=47c35000 (100000.000000), Expected=100000.000000
+
+ Test 8: Multiplication with Zero:
+Time=70000: result=00000000
+Time=80000: A=00000000 (0.000000) * B=40400000 (3.000000) = Result=00000000 (0.000000), Expected=0.000000
+
+ Test 9: Very Small Result: 
+Time=80000: result=3a000000
+Time=90000: A=3c800000 (0.015625) * B=3d000000 (0.031250) = Result=3a000000 (0.000488), Expected=0.000488
+
+ Test 10: Custom Values (7.5 * 4.2): 
+Time=90000: result=41fbffff
+Time=100000: A=40f00000 (7.500000) * B=40866666 (4.200000) = Result=41fbffff (31.499998), Expected=31.499999
+
+ Test 11: Fractional Multiplication (0.1 * 0.2): 
+Time=100000: result=3ca3d708
+Time=110000: A=3dcccccc (0.100000) * B=3e4ccccc (0.200000) = Result=3ca3d708 (0.020000), Expected=0.020000
+
+ Test 12: Mixed Values (12.75 * -8.5): 
+Time=110000: result=c2d8c000
+Time=120000: A=414c0000 (12.750000) * B=c1080000 (-8.500000) = Result=c2d8c000 (-108.375000), Expected=-108.375000
+Simulation Complete
+$finish called at time : 120 ns : File "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_9/Lab_9.srcs/sim_1/new/fp_multiplier_tb.v" Line 161

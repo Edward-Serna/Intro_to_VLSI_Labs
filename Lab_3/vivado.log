@@ -1,0 +1,425 @@
+#-----------------------------------------------------------
+# Vivado v2024.2 (64-bit)
+# SW Build 5239630 on Fri Nov 08 22:35:27 MST 2024
+# IP Build 5239520 on Sun Nov 10 16:12:51 MST 2024
+# SharedData Build 5239561 on Fri Nov 08 14:39:27 MST 2024
+# Start of session at: Sat Sep 20 14:47:10 2025
+# Process ID         : 29004
+# Current directory  : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent15780 C:\Users\serna\OneDrive\Documents\Vivado\Intro_to_VLSI\Lab_3\Lab_3.xpr
+# Log file           : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/vivado.log
+# Journal file       : C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3\vivado.jou
+# Running On         : DESKTOP-G5FEACV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : 11th Gen Intel(R) Core(TM) i7-1165G7 @ 2.80GHz
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 4
+# CPU Logical cores  : 8
+# Host memory        : 16801 MB
+# Swap memory        : 7784 MB
+# Total Virtual      : 24586 MB
+# Available Virtual  : 5707 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.xpr
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2024.2/data/ip'.
+open_project: Time (s): cpu = 00:00:20 ; elapsed = 00:00:07 . Memory (MB): peak = 1163.035 ; gain = 29.926
+update_compile_order -fileset sources_1
+launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-12493] Simulation top is 'tb_sync_memory'
+WARNING: [Vivado 12-13340] Unable to auto find GCC executables from simulator install path! (path not set)
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'C:/Xilinx/Vivado/2024.2/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_sync_memory' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj tb_sync_memory_vlog.prj"
+INFO: [USF-XSim-69] 'compile' step finished in '4' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.sim/sim_1/behav/xsim'
+"xelab --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_sync_memory_behav xil_defaultlib.tb_sync_memory xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator v2024.2.0
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.2/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_sync_memory_behav xil_defaultlib.tb_sync_memory xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+INFO: [XSIM 43-4323] No Change in HDL. Linking previously generated obj files to create kernel
+INFO: [USF-XSim-69] 'elaborate' step finished in '4' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "tb_sync_memory_behav -key {Behavioral:sim_1:Functional:tb_sync_memory} -tclbatch {tb_sync_memory.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Time resolution is 1 ps
+source tb_sync_memory.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+Time=0 clk=0 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0xxx
+Time=10000 clk=1 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0xxx
+Time=20000 clk=0 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0xxx
+Time=30000 clk=1 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0xxx
+Time=40000 clk=0 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0xxx
+TEST 1: Reset Operation
+Memory Reset - All locations cleared
+Memory[0] = 0xxx
+Memory[1] = 0xxx
+Memory[2] = 0xxx
+Memory[3] = 0xxx
+Memory[4] = 0xxx
+Memory[5] = 0xxx
+Memory[6] = 0xxx
+Memory[7] = 0xxx
+Memory[8] = 0xxx
+Memory[9] = 0xxx
+Memory[10] = 0xxx
+Memory[11] = 0xxx
+Memory[12] = 0xxx
+Memory[13] = 0xxx
+Memory[14] = 0xxx
+Memory[15] = 0xxx
+Memory[16] = 0xxx
+Memory[17] = 0xxx
+Memory[18] = 0xxx
+Memory[19] = 0xxx
+Memory[20] = 0xxx
+Memory[21] = 0xxx
+Memory[22] = 0xxx
+Memory[23] = 0xxx
+Memory[24] = 0xxx
+Memory[25] = 0xxx
+Memory[26] = 0xxx
+Memory[27] = 0xxx
+Memory[28] = 0xxx
+Memory[29] = 0xxx
+Memory[30] = 0xxx
+Memory[31] = 0xxx
+Memory[32] = 0xxx
+Memory[33] = 0xxx
+Memory[34] = 0xxx
+Memory[35] = 0xxx
+Memory[36] = 0xxx
+Memory[37] = 0xxx
+Memory[38] = 0xxx
+Memory[39] = 0xxx
+Memory[40] = 0xxx
+Memory[41] = 0xxx
+Memory[42] = 0xxx
+Memory[43] = 0xxx
+Memory[44] = 0xxx
+Memory[45] = 0xxx
+Memory[46] = 0xxx
+Memory[47] = 0xxx
+Memory[48] = 0xxx
+Memory[49] = 0xxx
+Memory[50] = 0xxx
+Memory[51] = 0xxx
+Memory[52] = 0xxx
+Memory[53] = 0xxx
+Memory[54] = 0xxx
+Memory[55] = 0xxx
+Memory[56] = 0xxx
+Memory[57] = 0xxx
+Memory[58] = 0xxx
+Memory[59] = 0xxx
+Memory[60] = 0xxx
+Memory[61] = 0xxx
+Memory[62] = 0xxx
+Memory[63] = 0xxx
+Time=50000 clk=1 reset=1 we=0 re=0 addr=0 wdata=0x00 rdata=0x00
+Time=60000 clk=0 reset=1 we=0 re=0 addr=0 wdata=0x00 rdata=0x00
+Time=70000 clk=1 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0x00
+Time=80000 clk=0 reset=0 we=0 re=0 addr=0 wdata=0x00 rdata=0x00
+
+Current Memory Contents
+
+
+
+TEST 2: Write Operations 
+Time 90000: WRITE - Address 0 = 0xaa
+Time=90000 clk=1 reset=0 we=1 re=0 addr=0 wdata=0xaa rdata=0x00
+Time=100000 clk=0 reset=0 we=1 re=0 addr=0 wdata=0xaa rdata=0x00
+Time 110000: WRITE - Address 5 = 0x55
+Time=110000 clk=1 reset=0 we=1 re=0 addr=5 wdata=0x55 rdata=0x00
+Time=120000 clk=0 reset=0 we=1 re=0 addr=5 wdata=0x55 rdata=0x00
+Time 130000: WRITE - Address 10 = 0xff
+Time=130000 clk=1 reset=0 we=1 re=0 addr=10 wdata=0xff rdata=0x00
+Time=140000 clk=0 reset=0 we=1 re=0 addr=10 wdata=0xff rdata=0x00
+Time 150000: WRITE - Address 63 = 0x33
+Time=150000 clk=1 reset=0 we=1 re=0 addr=63 wdata=0x33 rdata=0x00
+Time=160000 clk=0 reset=0 we=1 re=0 addr=63 wdata=0x33 rdata=0x00
+Time 170000: WRITE - Address 6 = 0x99
+Time=170000 clk=1 reset=0 we=1 re=0 addr=6 wdata=0x99 rdata=0x00
+Time=180000 clk=0 reset=0 we=1 re=0 addr=6 wdata=0x99 rdata=0x00
+Time=190000 clk=1 reset=0 we=0 re=0 addr=6 wdata=0x99 rdata=0x00
+Time=200000 clk=0 reset=0 we=0 re=0 addr=6 wdata=0x99 rdata=0x00
+
+Current Memory Contents
+Memory[0] = 0xaa
+Memory[5] = 0x55
+Memory[6] = 0x99
+Memory[10] = 0xff
+Memory[63] = 0x33
+
+
+TEST 3: Read Operations
+Time 210000: READ - Address 0 = 0xaa
+Time=210000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x99 rdata=0xaa
+Time=220000 clk=0 reset=0 we=0 re=1 addr=0 wdata=0x99 rdata=0xaa
+Time 230000: READ - Address 0 = 0xaa
+Time=230000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x99 rdata=0xaa
+Expected: 0xAA, Got: 0xaa
+Time=231000 clk=1 reset=0 we=0 re=1 addr=5 wdata=0x99 rdata=0xaa
+Time=240000 clk=0 reset=0 we=0 re=1 addr=5 wdata=0x99 rdata=0xaa
+Time 250000: READ - Address 5 = 0x55
+Time=250000 clk=1 reset=0 we=0 re=1 addr=5 wdata=0x99 rdata=0x55
+Expected: 0x55, Got: 0x55
+Time=251000 clk=1 reset=0 we=0 re=1 addr=10 wdata=0x99 rdata=0x55
+Time=260000 clk=0 reset=0 we=0 re=1 addr=10 wdata=0x99 rdata=0x55
+Time 270000: READ - Address 10 = 0xff
+Time=270000 clk=1 reset=0 we=0 re=1 addr=10 wdata=0x99 rdata=0xff
+Expected: 0xFF, Got: 0xff
+Time=271000 clk=1 reset=0 we=0 re=1 addr=63 wdata=0x99 rdata=0xff
+Time=280000 clk=0 reset=0 we=0 re=1 addr=63 wdata=0x99 rdata=0xff
+Time 290000: READ - Address 63 = 0x33
+Time=290000 clk=1 reset=0 we=0 re=1 addr=63 wdata=0x99 rdata=0x33
+Expected: 0x33, Got: 0x33
+Time=291000 clk=1 reset=0 we=0 re=1 addr=6 wdata=0x99 rdata=0x33
+Time=300000 clk=0 reset=0 we=0 re=1 addr=6 wdata=0x99 rdata=0x33
+Time 310000: READ - Address 6 = 0x99
+Time=310000 clk=1 reset=0 we=0 re=1 addr=6 wdata=0x99 rdata=0x99
+Invalid address read result: 0x99
+Time=311000 clk=1 reset=0 we=0 re=1 addr=20 wdata=0x99 rdata=0x99
+Time=320000 clk=0 reset=0 we=0 re=1 addr=20 wdata=0x99 rdata=0x99
+Time 330000: READ - Address 20 = 0x00
+Time=330000 clk=1 reset=0 we=0 re=1 addr=20 wdata=0x99 rdata=0x00
+Unwritten address read result: 0x00
+Time=331000 clk=1 reset=0 we=0 re=0 addr=20 wdata=0x99 rdata=0x00
+Time=340000 clk=0 reset=0 we=0 re=0 addr=20 wdata=0x99 rdata=0x00
+
+Current Memory Contents
+Memory[0] = 0xaa
+Memory[5] = 0x55
+Memory[6] = 0x99
+Memory[10] = 0xff
+Memory[63] = 0x33
+
+
+
+TEST 4: Simultaneous Read/Write Priority Test
+Time 350000: WRITE PRIORITY - Address 15 = 0xbb
+Time=350000 clk=1 reset=0 we=1 re=1 addr=15 wdata=0xbb rdata=0xbb
+Time=360000 clk=0 reset=0 we=1 re=1 addr=15 wdata=0xbb rdata=0xbb
+Time 370000: WRITE PRIORITY - Address 15 = 0xbb
+Time=370000 clk=1 reset=0 we=1 re=1 addr=15 wdata=0xbb rdata=0xbb
+During simultaneous R/W, read_data = 0xbb (should be 0xBB)
+Time=371000 clk=1 reset=0 we=0 re=0 addr=15 wdata=0xbb rdata=0xbb
+Time=380000 clk=0 reset=0 we=0 re=0 addr=15 wdata=0xbb rdata=0xbb
+Time 390000: READ - Address 15 = 0xbb
+Time=390000 clk=1 reset=0 we=0 re=1 addr=15 wdata=0xbb rdata=0xbb
+Time=400000 clk=0 reset=0 we=0 re=1 addr=15 wdata=0xbb rdata=0xbb
+Time 410000: READ - Address 15 = 0xbb
+Time=410000 clk=1 reset=0 we=0 re=1 addr=15 wdata=0xbb rdata=0xbb
+Verification read from address 15: 0xbb
+Time=411000 clk=1 reset=0 we=0 re=0 addr=15 wdata=0xbb rdata=0xbb
+Time=420000 clk=0 reset=0 we=0 re=0 addr=15 wdata=0xbb rdata=0xbb
+
+TEST 5: Comprehensive Write Test
+Time 430000: WRITE - Address 0 = 0x00
+Time=430000 clk=1 reset=0 we=1 re=0 addr=0 wdata=0x00 rdata=0xbb
+Time=440000 clk=0 reset=0 we=1 re=0 addr=0 wdata=0x00 rdata=0xbb
+Time 450000: WRITE - Address 1 = 0x04
+Time=450000 clk=1 reset=0 we=1 re=0 addr=1 wdata=0x04 rdata=0xbb
+Time=460000 clk=0 reset=0 we=1 re=0 addr=1 wdata=0x04 rdata=0xbb
+Time 470000: WRITE - Address 2 = 0x08
+Time=470000 clk=1 reset=0 we=1 re=0 addr=2 wdata=0x08 rdata=0xbb
+Time=480000 clk=0 reset=0 we=1 re=0 addr=2 wdata=0x08 rdata=0xbb
+Time 490000: WRITE - Address 3 = 0x0c
+Time=490000 clk=1 reset=0 we=1 re=0 addr=3 wdata=0x0c rdata=0xbb
+Time=500000 clk=0 reset=0 we=1 re=0 addr=3 wdata=0x0c rdata=0xbb
+Time 510000: WRITE - Address 4 = 0x10
+Time=510000 clk=1 reset=0 we=1 re=0 addr=4 wdata=0x10 rdata=0xbb
+Time=520000 clk=0 reset=0 we=1 re=0 addr=4 wdata=0x10 rdata=0xbb
+Time 530000: WRITE - Address 5 = 0x14
+Time=530000 clk=1 reset=0 we=1 re=0 addr=5 wdata=0x14 rdata=0xbb
+Time=540000 clk=0 reset=0 we=1 re=0 addr=5 wdata=0x14 rdata=0xbb
+Time 550000: WRITE - Address 6 = 0x18
+Time=550000 clk=1 reset=0 we=1 re=0 addr=6 wdata=0x18 rdata=0xbb
+Time=560000 clk=0 reset=0 we=1 re=0 addr=6 wdata=0x18 rdata=0xbb
+Time 570000: WRITE - Address 7 = 0x1c
+Time=570000 clk=1 reset=0 we=1 re=0 addr=7 wdata=0x1c rdata=0xbb
+Time=580000 clk=0 reset=0 we=1 re=0 addr=7 wdata=0x1c rdata=0xbb
+Time=590000 clk=1 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0xbb
+Time=600000 clk=0 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0xbb
+Time 610000: READ - Address 0 = 0x00
+Time=610000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+Time=620000 clk=0 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+Time 630000: READ - Address 0 = 0x00
+Time=630000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+Address 0: Expected 0x00, Got 0x00
+Time=631000 clk=1 reset=0 we=0 re=1 addr=1 wdata=0x1c rdata=0x00
+Time=640000 clk=0 reset=0 we=0 re=1 addr=1 wdata=0x1c rdata=0x00
+Time 650000: READ - Address 1 = 0x04
+Time=650000 clk=1 reset=0 we=0 re=1 addr=1 wdata=0x1c rdata=0x04
+Address 1: Expected 0x04, Got 0x04
+Time=651000 clk=1 reset=0 we=0 re=1 addr=2 wdata=0x1c rdata=0x04
+Time=660000 clk=0 reset=0 we=0 re=1 addr=2 wdata=0x1c rdata=0x04
+Time 670000: READ - Address 2 = 0x08
+Time=670000 clk=1 reset=0 we=0 re=1 addr=2 wdata=0x1c rdata=0x08
+Address 2: Expected 0x08, Got 0x08
+Time=671000 clk=1 reset=0 we=0 re=1 addr=3 wdata=0x1c rdata=0x08
+Time=680000 clk=0 reset=0 we=0 re=1 addr=3 wdata=0x1c rdata=0x08
+Time 690000: READ - Address 3 = 0x0c
+Time=690000 clk=1 reset=0 we=0 re=1 addr=3 wdata=0x1c rdata=0x0c
+Address 3: Expected 0x0C, Got 0x0c
+Time=691000 clk=1 reset=0 we=0 re=1 addr=4 wdata=0x1c rdata=0x0c
+Time=700000 clk=0 reset=0 we=0 re=1 addr=4 wdata=0x1c rdata=0x0c
+Time 710000: READ - Address 4 = 0x10
+Time=710000 clk=1 reset=0 we=0 re=1 addr=4 wdata=0x1c rdata=0x10
+Address 4: Expected 0x10, Got 0x10
+Time=711000 clk=1 reset=0 we=0 re=1 addr=5 wdata=0x1c rdata=0x10
+Time=720000 clk=0 reset=0 we=0 re=1 addr=5 wdata=0x1c rdata=0x10
+Time 730000: READ - Address 5 = 0x14
+Time=730000 clk=1 reset=0 we=0 re=1 addr=5 wdata=0x1c rdata=0x14
+Address 5: Expected 0x14, Got 0x14
+Time=731000 clk=1 reset=0 we=0 re=1 addr=6 wdata=0x1c rdata=0x14
+Time=740000 clk=0 reset=0 we=0 re=1 addr=6 wdata=0x1c rdata=0x14
+Time 750000: READ - Address 6 = 0x18
+Time=750000 clk=1 reset=0 we=0 re=1 addr=6 wdata=0x1c rdata=0x18
+Address 6: Expected 0x18, Got 0x18
+Time=751000 clk=1 reset=0 we=0 re=1 addr=7 wdata=0x1c rdata=0x18
+Time=760000 clk=0 reset=0 we=0 re=1 addr=7 wdata=0x1c rdata=0x18
+Time 770000: READ - Address 7 = 0x1c
+Time=770000 clk=1 reset=0 we=0 re=1 addr=7 wdata=0x1c rdata=0x1c
+Address 7: Expected 0x1C, Got 0x1c
+Time=771000 clk=1 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0x1c
+Time=780000 clk=0 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0x1c
+
+Current Memory Contents
+Memory[1] = 0x04
+Memory[2] = 0x08
+Memory[3] = 0x0c
+Memory[4] = 0x10
+Memory[5] = 0x14
+Memory[6] = 0x18
+Memory[7] = 0x1c
+Memory[10] = 0xff
+Memory[15] = 0xbb
+Memory[63] = 0x33
+
+
+
+TEST 6: Final Reset Test
+Memory Reset - All locations cleared
+Memory[0] = 0x00
+Memory[1] = 0x04
+Memory[2] = 0x08
+Memory[3] = 0x0c
+Memory[4] = 0x10
+Memory[5] = 0x14
+Memory[6] = 0x18
+Memory[7] = 0x1c
+Memory[8] = 0x00
+Memory[9] = 0x00
+Memory[10] = 0xff
+Memory[11] = 0x00
+Memory[12] = 0x00
+Memory[13] = 0x00
+Memory[14] = 0x00
+Memory[15] = 0xbb
+Memory[16] = 0x00
+Memory[17] = 0x00
+Memory[18] = 0x00
+Memory[19] = 0x00
+Memory[20] = 0x00
+Memory[21] = 0x00
+Memory[22] = 0x00
+Memory[23] = 0x00
+Memory[24] = 0x00
+Memory[25] = 0x00
+Memory[26] = 0x00
+Memory[27] = 0x00
+Memory[28] = 0x00
+Memory[29] = 0x00
+Memory[30] = 0x00
+Memory[31] = 0x00
+Memory[32] = 0x00
+Memory[33] = 0x00
+Memory[34] = 0x00
+Memory[35] = 0x00
+Memory[36] = 0x00
+Memory[37] = 0x00
+Memory[38] = 0x00
+Memory[39] = 0x00
+Memory[40] = 0x00
+Memory[41] = 0x00
+Memory[42] = 0x00
+Memory[43] = 0x00
+Memory[44] = 0x00
+Memory[45] = 0x00
+Memory[46] = 0x00
+Memory[47] = 0x00
+Memory[48] = 0x00
+Memory[49] = 0x00
+Memory[50] = 0x00
+Memory[51] = 0x00
+Memory[52] = 0x00
+Memory[53] = 0x00
+Memory[54] = 0x00
+Memory[55] = 0x00
+Memory[56] = 0x00
+Memory[57] = 0x00
+Memory[58] = 0x00
+Memory[59] = 0x00
+Memory[60] = 0x00
+Memory[61] = 0x00
+Memory[62] = 0x00
+Memory[63] = 0x33
+Time=790000 clk=1 reset=1 we=0 re=0 addr=7 wdata=0x1c rdata=0x00
+Time=800000 clk=0 reset=1 we=0 re=0 addr=7 wdata=0x1c rdata=0x00
+Time=810000 clk=1 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0x00
+Time=820000 clk=0 reset=0 we=0 re=0 addr=7 wdata=0x1c rdata=0x00
+Time 830000: READ - Address 0 = 0x00
+Time=830000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+Time=840000 clk=0 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+Time 850000: READ - Address 0 = 0x00
+Time=850000 clk=1 reset=0 we=0 re=1 addr=0 wdata=0x1c rdata=0x00
+After reset, address 0 contains: 0x00 (should be 0x00)
+Time=851000 clk=1 reset=0 we=0 re=1 addr=15 wdata=0x1c rdata=0x00
+Time=860000 clk=0 reset=0 we=0 re=1 addr=15 wdata=0x1c rdata=0x00
+Time 870000: READ - Address 15 = 0x00
+Time=870000 clk=1 reset=0 we=0 re=1 addr=15 wdata=0x1c rdata=0x00
+After reset, address 15 contains: 0x00 (should be 0x00)
+Time=871000 clk=1 reset=0 we=0 re=0 addr=15 wdata=0x1c rdata=0x00
+Time=880000 clk=0 reset=0 we=0 re=0 addr=15 wdata=0x1c rdata=0x00
+
+Done
+$finish called at time : 890 ns : File "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab_3/Lab_3.srcs/sim_1/new/Lab_3_tb.v" Line 120
+xsim: Time (s): cpu = 00:00:09 ; elapsed = 00:00:06 . Memory (MB): peak = 1186.312 ; gain = 12.902
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'tb_sync_memory_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:11 ; elapsed = 00:00:15 . Memory (MB): peak = 1186.312 ; gain = 12.902
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Sat Sep 20 14:50:11 2025...

@@ -1,0 +1,6 @@
+Time resolution is 1 ps
+                   0 | 1067450368 | 1075838976 |          x (15)
+               50000 | 1078523331 | 1078523331 | 1078460416 (15)
+              100000 | 1103101952 | 1107296256 | 1092468972 (15)
+              150000 | 1085905306 | 1082549862 | 1145044992 (15)
+$finish called at time : 200 ns : File "C:/Users/serna/OneDrive/Documents/Vivado/Intro_to_VLSI/Lab9/Lab9.srcs/sim_1/new/tb.v" Line 28
